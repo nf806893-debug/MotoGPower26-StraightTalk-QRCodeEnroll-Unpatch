@@ -11,7 +11,7 @@
 I am not responsible for bricked devices, soft-bricked devices,
 boot loops, lost data, voided warranties, revoked warranties,
 failed flashes, corrupted partitions, dead eFuses, activation
-locks you can't get back out of, your carrier blacklisting the
+locks you can't get back out of, you zeroing the
 IMEI, thermonuclear war, or you missing a call because your phone
 was stuck on the Motorola logo. Flash at your own risk.
 > *If it breaks, you get to keep both pieces. If you point the finger at me for messing up your device, I will laugh at you. Maybe.*
