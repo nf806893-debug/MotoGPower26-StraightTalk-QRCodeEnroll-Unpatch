@@ -61,7 +61,7 @@ Before using any firmware package:
 - Firmware flashing can erase data or leave a device unable to boot.
 - A matching model number alone does not prove that a package is compatible with a carrier variant or bootloader state.
 - Fastboot accepting a command is not proof that the complete firmware operation is safe.
-- Do NOT, at all costs, interrupt a firmware operation.
+- Do **NOT**, at all costs, interrupt a firmware operation.
 - Keep a verified copy of the device's original firmware and important personal data.
 - Use Motorola's official support and recovery resources for device recovery.
 
