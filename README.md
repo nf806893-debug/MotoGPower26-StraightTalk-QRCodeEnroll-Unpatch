@@ -43,7 +43,9 @@ These are the included firmware files in the Google Drive:
 - `dtbo.img`
 - `super.img_sparsechunk.0` through `super.img_sparsechunk.25`
 
-You need platform-tools r33.0.3 since newer versions do break flashing. You'll also need Motorola USB Drivers, or any driver that can properly detect it in Fastboot and use ADB.
+You need platform-tools r33.0.3 since newer versions do break flashing. You'll also need Motorola USB Drivers, or any driver that can properly detect it in Fastboot and use ADB. I'll include this version of platform-tools as a release.
+The firmware archive can be found [here](https://drive.google.com/drive/folders/10I3aswQjzucI4wsNynUE8DIyyKKRrU_N?usp=drive_link). 
+
 
 ## Verify your downloaded archive
 
