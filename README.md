@@ -4,6 +4,8 @@
 >
 > This repository documents a firmware compatibility observation involving the Straight Talk / TracFone prepaid Moto G Power 2026.
 
+For the QR Code enrollment, on the setup splash screen, tap it 7 times until you get a QR Code scanner screen and scan the QR code at [Sanrax's TestDPC QR](https://sanrax.github.io/testdpc-qr/) and follow the steps. 
+
 ## Device and firmware identification
 
 - **Device:** Moto G Power 2026
