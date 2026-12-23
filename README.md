@@ -2,9 +2,21 @@
 
 > **Status:** Self-reported test on one device. Not an official Motorola procedure.
 >
-> This repository documents a firmware compatibility observation involving the Straight Talk / TracFone prepaid Moto G Power 2026.
+> The firmware package is my own mirror of a previously-downloaded 4_9 build, not pulled fresh from Motorola.
 
-For the QR Code enrollment, on the setup splash screen, tap it 7 times until you get a QR Code scanner screen and scan the QR code at [Sanrax's TestDPC QR](https://sanrax.github.io/testdpc-qr/) and follow the steps. 
+ > For the QR Code enrollment, on the setup splash screen, tap it 7 times until you get a QR Code scanner screen and scan the QR code at [Sanrax's TestDPC QR](https://sanrax.github.io/testdpc-qr/) and follow the steps. 
+
+## Disclaimer
+
+I am not responsible for bricked devices, soft-bricked devices,
+boot loops, lost data, voided warranties, revoked warranties,
+failed flashes, corrupted partitions, dead eFuses, activation
+locks you can't get back out of, your carrier blacklisting the
+IMEI, thermonuclear war, or you missing a call because your phone
+was stuck on the Motorola logo. Flash at your own risk.
+> *If it breaks, you get to keep both pieces. If you point the finger at me for messing up your device, I will laugh at you. Maybe.*
+
+
 
 ## Device and firmware identification
 
@@ -66,7 +78,3 @@ Before using any firmware package:
 - Do **NOT**, at all costs, interrupt a firmware operation.
 - Keep a verified copy of the device's original firmware and important personal data.
 - Use Motorola's official support and recovery resources for device recovery.
-
-## Disclaimer
-
-This is an unofficial community compatibility note based on one user's report. It is provided for documentation only. Motorola, Google, Straight Talk, and TracFone have not endorsed this repository. Use of firmware files is at your own risk.
