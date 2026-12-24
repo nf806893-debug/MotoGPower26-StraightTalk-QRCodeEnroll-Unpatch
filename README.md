@@ -41,7 +41,7 @@ The author reports the following behavior on one XT2617V:
 | Firmware | Reported behavior |
 |---|---|
 | `4_9_2` | Setup reached a Motorola Phone Activation error during the author's TestDPC QR workflow. |
-| `4_9` | The author's QR workflow completed; the device displayed “Work profile deleted” and “Admin relinquished device for personal use.” after de-enrolling from Test DPC. |
+| `4_9` | The author's QR workflow completed; the device displayed “Work profile deleted” and “Admin relinquished device for personal use.” after de-enrolling from Test DPC. OTA is broken (Package verification failed) |
 
 This is an individual report. It does not establish that every XT2617V, Straight Talk device, or TracFone prepaid device will behave the same way. The precise cause of the difference has not been independently established.
 
